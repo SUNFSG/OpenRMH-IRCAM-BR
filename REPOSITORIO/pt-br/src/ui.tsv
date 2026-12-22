@@ -1,0 +1,316 @@
+Default Save File Path:  	Pasta padrão:  
+Triggered!	Acionado!
+Camera Detector: 	Detector: 
+Camera Core: 	Núcleo: 
+Camera Shutter: 	Obturador: 
+Click To\nBrowse And Open\nSnapShot File	Abrir\nimagem
+Click To\nBrowse And Open\nVideo File	Abrir\nvídeo
+Connect	Conectar
+Temperature Correction [	Correção de temp. [
+Ambient Temperature [	Temp. ambiente [
+Reflected Temperature [	Temp. refletida [
+Maximum Drift Temperature [	Desvio máximo [
+Max: 	Máx: 
+Min: 	Mín: 
+Center: 	Centro: 
+File is Open\nAnd Ready	Arquivo\naberto
+Please Wait...	Aguarde...
+Connected	Conectada
+Camera Not Found!	Sem câmera
+External Executable Not Found!	Programa externo não encontrado.
+txt files (*.txt)|*.txt|All files (*.*)|*.*	Arquivos de texto (*.txt)|*.txt|Todos os arquivos (*.*)|*.*
+ChoosePixelFormat Failed	Erro ao escolher o formato de pixel.
+SetPixelFormat Failed	Erro ao definir o formato de pixel.
+wglCreateContext Failed	Erro ao criar o contexto OpenGL.
+wglMakeCurrent Failed	Erro ao ativar o contexto OpenGL.
+Temperature: 	Temperatura: 
+Temperature: N/A 	Temperatura: N/D 
+PLEASE NOTE!\nIf You Are Connecting To A TOPDON Or P2/Pro Camera And Have The TCView\nSoftware Drivers Installed, You Will Need To Uninstall The TOPDON Drivers\nTo Use Your TOPDON Or P2/Pro Camera With This Software!\n The Driver Can Be Uninstalled From Windows Device Manager.	Atenção ao usar câmeras TOPDON ou P2/Pro\n\nSe os drivers do TCView estiverem instalados, remova os drivers\nTOPDON pelo Gerenciador de Dispositivos do Windows para usar\na câmera com o IRCAM.
+%RH	%UR
+Meter	m
+ Sec	 s
+ Frames	 quadros
+ Pixels	 pixels
+Object Distance:	Distância:
+Temperature Correction:	Correção de temp.:
+Ambient Temperature:	Temp. ambiente:
+Reflected Temperature:	Temp. refletida:
+Surrounding Humidity:	Umidade relativa:
+Object Emissivity:	Emissividade:
+Thermal Camera Configuration:	Configuração da câmera
+Video Information:	Dados do vídeo
+Video Duration [Sec]:	Duração [s]:
+Current Frame:	Quadro atual:
+Number Of Frames	Total de quadros
+Video Frame Rate:	Taxa de quadros:
+Video Frame Width:	Largura:
+Video Frame Height:	Altura:
+Step Forwards A Single Frame\n	Avançar um quadro
+Step Backwards A Single Frame\n	Voltar um quadro
+Play	Reproduzir
+Always In Front	Sempre à frente
+VideoPlayBackTools	Reprodução
+Stop	Parar
+ColorBar Max Temperature Range:	Temperatura máxima:
+Unit	Unidade
+Set The Desired Maximum And Minimum\nTemperature Ranges For The ColorBar	Defina os limites de temperatura\nda escala de cores.
+ColorBar Min Temperature Range:	Temperatura mínima:
+Apply	Aplicar
+ColorBarRangeDialog	Escala de cores
+InputValueDialog	Ajustar valor
+Take Live View\nSnapshot\nHotKey: S	Tirar foto da imagem ao vivo\nAtalho: S
+Open Screen Capture Tool\nHotKey: V	Abrir a ferramenta de captura de tela\nAtalho: V
+Change Temperature Unit: Celsius\nHotKey: C	Usar graus Celsius\nAtalho: C
+Toggle Live View \nFixed Aspect Ratio\nHotKey: A\n	Fixar ou liberar a proporção da imagem\nAtalho: A
+Toggle Live View \nImage Sharpening\nHotKey: Y	Ativar ou desativar a nitidez extra\nAtalho: Y
+Toggle Enhanced \nResolution Mode\nHotKey: X	Alternar a resolução aprimorada (1080p)\nAtalho: X
+  Live View\n  Run/Stop	  Iniciar\n  ou parar
+Live Vew Run/Stop\nRun/Stop HotKey: H\nSingle Trigger HotKey: O	Iniciar ou parar a transmissão: H\nCapturar um quadro: O
+Calibrate Camera\nHotKey: Q	Calibrar a câmera\nAtalho: Q
+Track Minimum Temperature\nHotKey: 2\n	Mostrar a temperatura mínima\nAtalho: 2
+Track Maximum Temperature\nHotKey: 1	Mostrar a temperatura máxima\nAtalho: 1
+Track Center Temperature\nHotKey: 3	Mostrar a temperatura no centro\nAtalho: 3
+Track Mouse Cursor \nTemperature\nHotKey: 8	Mostrar a temperatura sob o cursor\nAtalho: 8
+Live Color Palette:	Paleta de cores
+Record Live View Data\nFor Post-Analysis.\nClick To Toggle Start/Stop	Iniciar ou parar a gravação de dados\npara análise posterior
+Toggle Ultra \nResolution Mode\nHotKey: U	Alternar a resolução 4K\nAtalho: U
+LiveViewTools	Ferramentas
+Live View Stream:	Imagem ao vivo
+Toggle Live View Split View	Dividir a visualização
+Undock Tools Panel	Soltar o painel de ferramentas
+Toggle Tools Panel Visibility	Mostrar ou ocultar ferramentas
+Toggle ColorBar Visibility	Mostrar ou ocultar a escala de cores
+Invert Color Palette	Inverter paleta
+Invert Live View Palette	Inverter a paleta da imagem
+Invert Live View Dual Palette	Inverter a paleta dupla
+Invert ColorBar Background Palette	Inverter o fundo da escala
+Live View Mouse Wheel Rotation	Girar a imagem com a roda do mouse
+Enable	Ativar
+Disable	Desativar
+Rotate Live View Image CW	Girar no sentido horário
+Rotate Live View Image CCW	Girar no sentido anti-horário
+Set Sharpening Standard Deviation	Definir desvio padrão da nitidez
+Set Image Sharpening Strength	Ajustar intensidade da nitidez
+Edge Focus Assist Mode	Assistência de foco por bordas
+Delete Line	Excluir linha
+Delete All	Excluir tudo
+Delete Live ROI	Excluir região de interesse
+Delete Temp Label	Excluir marcador de temperatura
+Enable Label Background	Fundo dos marcadores
+Enable Background	Ativar fundo
+Disable Background	Desativar fundo
+Change Line Colors	Cores das linhas
+Selected Color	Cor da seleção
+Passive Color	Cor padrão
+Change ROI Colors	Cores das regiões de interesse
+Change Crosshair Colors	Cores das miras
+Change All Crosshair	Todas as miras
+Max Crosshair Color	Mira da máxima
+Min Crosshair Color	Mira da mínima
+Center Crosshair Color	Mira central
+Temp Crosshair Seleted Color	Mira selecionada
+Temp Crosshair Passive Color	Mira inativa
+Change Label Colors	Cores dos marcadores
+Change Label Background Color	Cor de fundo dos marcadores
+Change Drawing Order	Ordem de exibição
+ROI Boxes:	Regiões de interesse
+Bring To Front	Trazer para a frente
+Temp Measurements:	Medições de temperatura
+Spectrum Lines:	Linhas de espectro
+Live View Histogram:	Histograma ao vivo
+Histogram Source	Fonte do histograma
+Zoom Window	Janela de zoom
+Live View Spectrum	Espectro ao vivo
+Number Of Bins	Número de intervalos
+Allow Palette Range Change	Permitir ajuste da faixa da paleta
+Show Ranged Palette	Mostrar faixa selecionada
+Show Full Palette	Mostrar paleta completa
+Current Color Palette	Paleta atual
+Use Live View Palette	Usar paleta da imagem
+Use Dual Palette	Usar paleta dupla
+Live View ColorBar:	Escala de cores
+ColorBar Range Mode	Modo de ajuste da escala
+Auto	Automático
+Full Palette Range Adjustment	Ajustar toda a faixa da paleta
+ColorBar Temperature Ticks	Divisões da escala térmica
+Set ColorBar Temp Range	Definir limites de temperatura
+Mouse Wheel Temp Step Size	Incremento da roda do mouse
+Track Center Temperature	Acompanhar temperatura central
+Adjust Live Palette Range	Ajustar faixa da paleta da imagem
+Enable (Default)	Ativar (padrão)
+Adjust Dual Palette Range	Ajustar faixa da paleta dupla
+Disable (Default)	Desativar (padrão)
+Manual Low Range	Limite inferior manual
+Manual High Range	Limite superior manual
+LiveViewStream	Ao vivo
+ To 	 a 
+Value Range: 	Intervalo: 
+Set Sharpening Strength	Intensidade da nitidez
+Set UnSharp Standart Deviation	Desvio padrão da nitidez
+Dont Show This Message Again	Não mostrar esta mensagem novamente
+PopUpDialog	Informações
+Event:	Evento:
+Event Function:	Ação:
+Trigger Interval:	Intervalo:
+Sec	s
+Enable Event:	Ativar evento:
+Enable Event	Ativar evento
+Disabling Event:	Desativação:
+Disable Event On First Trigger	Desativar após o primeiro disparo
+   General And Periodic Trigger Event Configuration:	   Disparos periódicos
+High Temp:	Temp. alta:
+Low Temp:	Temp. baixa:
+High Temperature Threshold:	Limite superior:
+Low Temperature Threshold:	Limite inferior:
+Alarm Type:	Tipo de alarme:
+Alarm:	Alarme:
+Alarm Data Source:	Fonte dos dados:
+Enable Alarm:	Ativar alarme:
+Enable Alarm	Ativar alarme
+Alarm Trigger Events:	Ações do alarme:
+Seconds	Segundos
+Trigger Event Delay:	Atraso do disparo:
+Enable Trigger Events	Ativar ações
+Enable Trigger Sound	Ativar som
+Press The Target Alarm Button, To Reset The Execution Of The Target Alarms Trigger Event. The Alarms Button Border Will Be RED, If Its Trigger Event Has Been Executed. 	Clique no alarme para rearmá-lo. A borda vermelha indica que a ação já foi executada.
+   Temperature Alarms Configuration:	   Alarmes de temperatura
+Default Save File Path:	Pasta padrão:
+Select The Desired Data Logging CSV Delimiter. This Setting Will Be Saved For Every Session.	Selecione o separador do arquivo CSV. A opção será salva para as próximas sessões.
+Press The Button, To Set The Default \nCSV Data Logging Save File Path.	Escolher a pasta padrão\ndos registros CSV
+The Data Logging Interval, Determines The \nMeasurement Interval For Each Sample Written To The CSV File.	O intervalo define o tempo entre as amostras gravadas no arquivo CSV.
+Logging Sample Interval:	Intervalo de amostragem:
+Hours	Horas
+Minutes	Minutos
+Duration:	Duração:
+Configure The Data Logging Session Duration.\nData Logging Will Stop Once The Duration Time Has Been Reached.	Defina a duração do registro.\nA gravação para ao final do período.
+   Data Logging Session Settings:	   Registro de dados
+Line Width:	Espessura:
+Line Color:	Cor da linha:
+Plot Data Set	Série
+Data Set:	Série:
+Data Set Source:	Origem dos dados:
+Data Set Line Width:	Espessura da linha:
+Data Set Color:	Cor da série:
+Enable Plot:	Ativar gráfico:
+   Temperature Plot Data Set Settings:	   Séries do gráfico de temperatura
+Video Capturing Framerate:	Taxa de quadros (FPS)
+Sets The Number Of Captured Video Frames In Hz (Frames Per Sec).	Quantidade de quadros gravados por segundo.
+Save Raw Data File Recording.\nFor Post-Analysis Of Recorded Data	Salvar os dados brutos (RAW)\npara análise posterior
+Press The Button, To Set The Default \nRecording Save File Path.	Escolher a pasta padrão\ndas gravações
+Use Native Windows Snipping Tool\nFor Screen Capturing And Screen Snips	Usar a Ferramenta de Captura\ndo Windows para fazer recortes
+Use Native Windows Screen\nCapturing Tool For WIndows 11	Usar a captura de tela\ndo Windows 11
+   Screen Capturing Tool And Video Recording Settings:	   Captura de tela e gravação de vídeo
+Select The Desired Full Frame Temperature Data CSV Delimiter. This Setting Will Be Saved For Every Session.	Selecione o separador do arquivo CSV de temperaturas. A opção será salva para as próximas sessões.
+Press The Button, To Toggle The Snapthot\nOf the Entire Live View Stream Panel\n	Incluir todo o painel na captura
+Press The Button, To Toggle Saving \nOf A RAW Image Sensor SnapShot.	Salvar imagem bruta (RAW) do sensor
+Press The Button, To Set The Default SnapShot \nAnd Temperature Data CSV Save File Path.	Escolher a pasta padrão das fotos\ne dos arquivos CSV de temperatura
+   Full Frame Temperature Data CSV And Snapshot Settings:	   Dados de temperatura e fotos
+Press The Button To Enable Thermal Camera Sensor\nDrift Based Calibration.\n	Ativar calibração por desvio térmico
+Maximum Drift Temperature [°C]:	Desvio máximo [°C]:
+Press The Button To Enable periodic Shutter Calibration.\n	Ativar calibração periódica do obturador
+Auto Calibration Period [Sec]:	Intervalo de calibração [s]:
+Camera Shutter: N/A\n	Obturador: N/D
+Camera Core: N/A	Núcleo: N/D
+Read Internal Camera\nTemperatures	Ler temperaturas\ninternas
+Camera Detector: N/A\n	Detector: N/D
+   Thermal Camera Calibration Settings:	   Calibração da câmera
+Press The Button, To Recover The Default\nCamera Temperature Setttings	Restaurar os valores padrão\nde temperatura da câmera
+Press The Button, To Read The Current\nCamera Configuration.	Ler a configuração\natual da câmera
+Press The Button, To Set The \nCamera Configuration.	Aplicar os ajustes\nà câmera
+Thermal Camera Configuration.	Parâmetros de medição
+Temperature Correction [°C]:	Correção de temp. [°C]:
+Surface Distance [Meters]:	Distância ao alvo [m]:
+Ambient Temperature [°C]:	Temp. ambiente [°C]:
+Object Surface Emissivity:	Emissividade do alvo:
+Surrounding Humidity [%];	Umidade relativa [%]:
+Reflected Temperature [°C]:	Temp. refletida [°C]:
+   Thermal Camera Configuration:	   Configuração da câmera
+Press The Button, To Disconnect\nFrom The Connected Thermal Camera.	Encerrar a conexão\ncom a câmera atual
+Sellect A Thermal Camera And Press Connect	Selecione a câmera e clique em Conectar
+Disconnect	Desconectar
+   Connect To A Thermal Camera:	   Conectar câmera térmica
+ThermalCameraGUI	Configurações
+Information:	Informações
+Line 1	Linha 1
+Line 2	Linha 2
+Line 3	Linha 3
+Line 4	Linha 4
+Line 5	Linha 5
+Temp Meas 1	Medição 1
+Temp Meas 2	Medição 2
+Temp Meas 3	Medição 3
+Temp Meas 4	Medição 4
+Temp Meas 5	Medição 5
+Temp Meas 6	Medição 6
+Temp Meas 7	Medição 7
+Temp Meas 8	Medição 8
+Temp Meas 9	Medição 9
+Temp Meas 10	Medição 10
+Line 1 Spectrum	Espectro da linha 1
+Line 2 Spectrum	Espectro da linha 2
+Line 3 Spectrum	Espectro da linha 3
+Line 4 Spectrum	Espectro da linha 4
+Line 5 Spectrum	Espectro da linha 5
+ROI 1 Area	Área da região 1
+ROI 2 Area	Área da região 2
+ROI 3 Area	Área da região 3
+ROI 4 Area	Área da região 4
+ROI 5 Area	Área da região 5
+ROI 6 Area	Área da região 6
+ROI 7 Area	Área da região 7
+ROI 8 Area	Área da região 8
+ROI 9 Area	Área da região 9
+ROI 10 Area	Área da região 10
+512 Bins	512 intervalos
+256 Bins	256 intervalos
+128 Bins	128 intervalos
+64 Bins	64 intervalos
+32 Bins	32 intervalos
+16 Bins	16 intervalos
+8 Bins	8 intervalos
+4 Bins	4 intervalos
+5 Ticks	5 divisões
+10 Ticks	10 divisões
+15 Ticks	15 divisões
+20 Ticks	20 divisões
+Step Size: 10	Passo: 10
+Step Size: 5	Passo: 5
+Step Size: 1	Passo: 1
+Step Size: 0.5	Passo: 0,5
+Step Size: 0.2	Passo: 0,2
+Step Size: 0.1	Passo: 0,1
+Periodic Event 5:	Evento periódico 5:
+Periodic Event 1:	Evento periódico 1:
+Periodic Event 2:	Evento periódico 2:
+Periodic Event 3:	Evento periódico 3:
+Periodic Event 4:	Evento periódico 4:
+Event 1 Interval:	Intervalo 1:
+Event 2 Interval:	Intervalo 2:
+Event 3 Interval:	Intervalo 3:
+Event 4 Interval:	Intervalo 4:
+Event 5 Interval:	Intervalo 5:
+Temp Alarm 1:	Alarme 1:
+Temp Alarm 2:	Alarme 2:
+Temp Alarm 3:	Alarme 3:
+Temp Alarm 4:	Alarme 4:
+Temp Alarm 5:	Alarme 5:
+Alarm 1 Status:	Estado 1:
+Alarm 2 Status:	Estado 2:
+Alarm 3 Status:	Estado 3:
+Alarm 4 Status:	Estado 4:
+Alarm 5 Status:	Estado 5:
+Alarm 4 Trigger Event Reset	Rearmar alarme 4
+Alarm 5 Trigger Event Reset	Rearmar alarme 5
+Alarm 3 Trigger Event Reset	Rearmar alarme 3
+Alarm 1 Trigger Event Reset	Rearmar alarme 1
+Alarm 2 Trigger Event Reset	Rearmar alarme 2
+Plot Data Set 10:	Série 10:
+Plot Data Set 9:	Série 9:
+Plot Data Set 8:	Série 8:
+Plot Data Set 7:	Série 7:
+Plot Data Set 6:	Série 6:
+Plot Data Set 5:	Série 5:
+Plot Data Set 4:	Série 4:
+Plot Data Set 3:	Série 3:
+Plot Data Set 2:	Série 2:
+Plot Data Set 1:	Série 1:

@@ -1,0 +1,6 @@
+PeriodicTriggerConfigMenuButton
+TempAlarmsConfigMenuButton
+DataLoggingSettingsMenuButton
+TempPlotDataSetSettingsMenuButton
+SnapshotConfigMenuButton
+AutoCalMenuButton

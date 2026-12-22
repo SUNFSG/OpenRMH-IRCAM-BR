@@ -1,0 +1,67 @@
+﻿IRCAM Thermal Viewer - Version 3.0.0
+Edição em português do Brasil para Windows 10 ou 11 de 64 bits
+
+Abra "IRCAM Thermal Viewer.exe" na pasta extraída. Mantenha as DLLs
+na mesma pasta, inclusive a nova IRCAM.Brasil.dll. O aplicativo usa
+o .NET Framework 4.7.2 ou superior. Não é preciso instalar o Visual Studio.
+As bibliotecas do Visual C++ estão incluídas.
+
+Conexão automática
+
+Na primeira abertura, o aplicativo procura o modelo da sessão anterior.
+Se necessário, selecione sua câmera em Configurações e clique em Conectar.
+Ao trocar de modelo, o aplicativo salva a escolha imediatamente no perfil
+do Windows em %LOCALAPPDATA%\IRCAM Thermal Viewer. Os modos de análise de
+arquivos não substituem a câmera salva.
+
+Nas próximas aberturas, deixe a câmera conectada ao USB antes de iniciar
+o aplicativo. Se o modelo for detectado, a transmissão abre na aba Ao vivo.
+A tentativa automática ocorre depois da primeira exibição da janela.
+Durante os tempos de espera da calibração, a interface pode ser redesenhada,
+sem interromper as rotinas de hardware nem iniciar comandos simultâneos.
+A abertura nativa do driver ainda pode ocupar a interface brevemente.
+Há uma tentativa por abertura. Se a câmera não for detectada, confira o
+modelo e clique em Conectar. O aplicativo permanece em Configurações.
+
+Se o Windows identificar o dispositivo apenas como "Camera" ou "USB Camera",
+faça a primeira conexão manual nesta edição. O programa guarda os códigos USB do
+fabricante e do produto para reconhecer o modelo. Se houver várias câmeras
+com o mesmo nome genérico, deixe apenas a câmera desejada conectada durante
+essa primeira conexão. Os códigos identificam o modelo, não o número de série.
+
+Configurações e registro
+
+A conexão fica no topo. Os parâmetros da câmera e as opções de captura
+e gravação ficam lado a lado, sempre abertos. O registro tem altura fixa
+no rodapé de Configurações. É possível rolar o histórico, copiar ou limpar
+as mensagens. O registro fica oculto durante a visualização ao vivo.
+
+Ao vivo e preferências
+
+A escala lateral e os botões de graus Celsius e de captura externa foram
+removidos. A unidade inicial continua sendo Celsius. A câmera fotográfica
+e a tecla S salvam uma única imagem PNG. REC grava vídeo. A tecla V abre
+a ferramenta de captura do Windows escolhida em Configurações.
+
+Ao alterar a paleta, as marcações de máxima, mínima, centro e cursor, a
+nitidez, a proporção fixa, 1080p ou 4K, o programa guarda a preferência.
+Também guarda a escolha da ferramenta do Windows. A cada abertura,
+a gravação começa configurada para 25 FPS e vídeo RAW desmarcado.
+Esses dois ajustes podem ser alterados durante a sessão.
+Essas escolhas ficam em %LOCALAPPDATA%\IRCAM Thermal Viewer\preferencias.txt.
+Na primeira abertura a edição brasileira usa a paleta Inferno e a configuração inicial padrão. A transmissão inicia ao conectar. Pausa e gravação são ações da sessão.
+Nenhuma gravação é iniciada automaticamente.
+
+Calibração
+
+Após o primeiro quadro válido de cada conexão, o programa ativa a escala
+automática de cores e solicita a calibração nos modelos compatíveis,
+incluindo a InfiRay T2S+ V2. Nos modelos sem suporte ao comando, como P2,
+P2 Pro, TOPDON e THOR001, o ajuste automático afeta apenas a escala
+de cores. O botão de calibração manual continua disponível.
+
+Esta é uma edição independente baseada em OpenRMH-IRCAM v3.0.0-community.5.
+https://github.com/Cyclotronic/OpenRMH-IRCAM
+As correções posteriores para arquivos RAW da Thermal Master P3 e THOR001
+não estão incluídas. Os testes foram feitos sem Windows e sem câmera física.
+Esta edição não possui assinatura digital.

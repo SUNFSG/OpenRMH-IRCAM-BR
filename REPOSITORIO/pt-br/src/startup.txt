@@ -1,0 +1,10 @@
+SelectedColorPaletteIndex=18
+LiveViewRunStopFlag=1
+MaxTempTrackingEnableFlag=1
+MinTempTrackingEnableFlag=1
+CenterTempTrackingEnableFlag=1
+CursorTempTrackEnableFlag=0
+LiveViewImageSharpeningEnableFlag=0
+FixedLiveViewAspectRatio=1
+EnhancedResEnableFlag=1
+UltraResolutionEnableFlag=1
