@@ -1,105 +1,58 @@
-# OpenRMH-IRCAM
+# OpenRMH-IRCAM-BR
 
-[![build](https://github.com/Cyclotronic/OpenRMH-IRCAM/actions/workflows/build.yml/badge.svg)](https://github.com/Cyclotronic/OpenRMH-IRCAM/actions/workflows/build.yml)
+**Visualizador de câmeras térmicas USB para Windows, em português do Brasil.**
 
-An open-source Windows viewer and analysis tool for low-cost USB thermal cameras (InfiRay, Thermal Master,
-TOPDON, UNI-T, HTI and others). It shows a live radiometric image, measures temperatures (spots, regions, lines),
-draws histograms and 3D surface plots, records and replays sessions, and exports temperature data for
-analysis (CSV, with MATLAB examples).
+Edição comunitária independente do [OpenRMH-IRCAM](https://github.com/Cyclotronic/OpenRMH-IRCAM), baseada no IRCAM Thermal Viewer 3.0.0. A versão **3.0.0 PT-BR** prioriza o uso diário, com a interface original simplificada e funções organizadas em duas telas.
 
-> **Status:** early. Builds with Visual Studio 2022 and has been run against a Thermal Master P2 Pro.
-> Other cameras on the supported list are untested by this project — reports welcome.
+[Releases e downloads](https://github.com/SUNFSG/OpenRMH-IRCAM-BR/releases) · [Como compilar](pt-br/COMPILAR.md) · [Projeto original](https://github.com/Cyclotronic/OpenRMH-IRCAM)
 
-## Download
+## Ao vivo
 
-**[Latest release](https://github.com/Cyclotronic/OpenRMH-IRCAM/releases/latest)** - built by GitHub Actions from the tagged source, in two forms:
-- **Installer** (`OpenRMH-IRCAM-<version>-setup.exe`) - installs to Program Files, adds Start Menu/desktop shortcuts and an
-  uninstaller, and silently installs the VC++ Redistributable if needed. Recommended for most people.
-- **Portable zip** (`OpenRMH-IRCAM-<version>-win-x64.zip`) - unzip anywhere and run `IRCAM Thermal Viewer.exe` directly, no install.
+![Tela Ao vivo da edição brasileira com imagem térmica de uma mão, pontos de temperatura e paleta Inferno](pt-br/imagens/ao-vivo.webp)
 
-Current: **v3.0.0-community.5**, a community build of IRCAM Thermal Viewer 3.0.0 (September 2026).
+## Configurações
 
-Requirements: Windows 10/11 x64 and .NET Framework 4.7.2 or later (included in current Windows). The Microsoft Visual C++
-Redistributable (x64) is required (the program uses the dynamic C++ runtime); the installer installs it for you, and the
-portable zip needs it installed separately (matching what the original author's own installer did) - get it from
-[Microsoft's page on it](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist).
-The executable is unsigned, so Windows SmartScreen may warn on first run; the release notes give each file's SHA-256.
-Tags look like `v<upstream version>-community.<n>`: the first part is the author's version, the number counts builds of this repository.
+![Tela de configurações da edição brasileira com InfiRay T2S+ V2 conectada, parâmetros de câmera, captura e registro de atividades](pt-br/imagens/configuracoes.webp)
 
-## Origin, status and intent
+Capturas reais fornecidas pelo mantenedor da edição brasileira, usando uma InfiRay T2S+ V2. Os valores de configuração exibidos são exemplos da sessão, não recomendações de calibração.
 
-OpenRMH-IRCAM is an **unofficial community repository** of the source code of **IRCAM Thermal Viewer**, written by
-**Rune Mark Hansen**. On 24-25 September 2026 the author announced that the complete source is released for everyone to
-use, copy, modify and own for free, and shared it publicly. He did not name a licence, so this repository applies the
-[MIT licence](LICENSE) with him as copyright holder ([`NOTICE.md`](NOTICE.md) has the details).
+## Principais recursos
 
-What this repository is for:
+- Interface em português do Brasil, com acesso a **Ao vivo** e **Configurações**.
+- Visualização térmica em tempo real, paletas de cores e marcações de temperatura máxima, mínima, central e sob o cursor.
+- Lembrança do último modelo selecionado e tentativa de conexão automática na abertura, quando o dispositivo é reconhecido.
+- Ajuste automático da faixa de cores e calibração de obturador nos modelos que suportam o comando.
+- Preferências de visualização preservadas entre sessões.
+- Captura PNG sem arquivo RAW adicional; gravação de vídeo com configuração inicial de 25 FPS e vídeo RAW desativado.
+- Configurações compactas em duas colunas e registro de atividades fixo, oculto na exibição ao vivo.
+- Pacote simplificado com bibliotecas necessárias, sem exigir a instalação do Visual Studio para usar o aplicativo.
 
-- **Keeping the author's work identifiable.** His code and headers are unchanged; changes made here are small, separate and
-  listed in [`NOTICE.md`](NOTICE.md). Git history shows who changed what.
-- **Making it easy to build.** The original share is about 9 GB, most of it Visual Studio build output and caches. This
-  repository is source only (about 40 MB, most of it the user manual's screenshots); `scripts/fetch-deps.ps1` downloads the third-party libraries and a GitHub Actions
-  workflow builds it on every push.
-- **Staying stand-alone.** The program has no licence check, and its source contains no networking code. Its only
-  outward action is opening a web link in your default browser when you click one.
-- **Coordinating with the author.** If he publishes his own repository, this one will be aligned with it rather than compete.
+## Requisitos e uso
 
-Author: Rune Mark Hansen - <https://rmg-engineering.com/>
+- Windows 10 ou 11 de 64 bits e .NET Framework 4.7.2 ou superior.
+- Câmera térmica USB compatível com a base [OpenRMH-IRCAM v3.0.0-community.5](https://github.com/Cyclotronic/OpenRMH-IRCAM/releases/tag/v3.0.0-community.5).
+- Bibliotecas gráficas e runtime Visual C++ compatíveis.
 
-## Features
+Após a publicação dos binários em **Releases**, extraia todo o ZIP portátil em uma pasta nova ou execute o pacote EXE autoextrator. Abra `IRCAM Thermal Viewer.exe` e mantenha as DLLs ao lado dele. Conecte a câmera, selecione seu modelo em Configurações e clique em Conectar na primeira utilização, se necessário.
 
-- Live view from USB thermal cameras (DirectShow/UVC) with temperature range switching and shutter calibration
-- Cursor, spot, ROI and line temperature measurement; temperature alarms
-- Emissivity table, colour palettes (custom palette creator), colour bar, histogram, 3D surface plot (OpenGL)
-- Snapshot and recording analysis modes (work on saved data — no camera needed)
-- Full-frame temperature export and data logging to CSV
+A transmissão deverá iniciar automaticamente quando a conexão for estabelecida. Para dispositivos que aparecem como “Camera” ou “USB Camera”, a primeira conexão manual permite associar a identificação USB do modelo. Consulte o [guia de uso da edição brasileira](pt-br/ferramentas/LEIA-ME.txt) para atalhos e detalhes.
 
-## User manual
+## Código e compilação
 
-[`docs/manual/manual.md`](docs/manual/manual.md) - the author's user manual, updated for 3.0.0 as a community edition.
-GitHub Actions builds it into a PDF on every push; the installer and the portable zip include it as
-`IRCAMSoftwareManual.pdf` (the installer also adds a Start Menu shortcut), and each release attaches it. The program's
-**User Guide** button opens it in your default PDF viewer.
+Este repositório é um fork dedicado às modificações da edição brasileira. O código C++ original fica disponível no [projeto upstream](https://github.com/Cyclotronic/OpenRMH-IRCAM), e a implementação das modificações desta edição está em [pt-br/src](pt-br/src). Ela combina um módulo C# para localização, layout e preferências com uma transformação de IL, que utiliza o binário oficial da **community.5** como entrada. Não é uma recompilação integral do aplicativo C++ e não utiliza o HEAD do upstream como base binária.
 
-## Supported cameras
+O [guia de compilação](pt-br/COMPILAR.md) explica como gerar o executável modificado, com hash da base fixado, e como preparar o pacote. Os scripts e o verificador de integridade estão na pasta [pt-br/ferramentas](pt-br/ferramentas).
 
-See [`docs/SUPPORTED-CAMERAS.md`](docs/SUPPORTED-CAMERAS.md). **Choose your exact model in the camera list** — many
-cameras appear to Windows as the generic name "USB Camera", so the list entry, not auto-detection, tells the
-program which protocol to use. (Thermal Master P2 Pro → *"InfiRay Or Thermal Master P2Pro"*.)
+## Estado da versão
 
-## Build
+Esta é uma edição comunitária em pré-lançamento. Foram feitos testes estáticos, de lógica e de integridade de empacotamento. As capturas mostram o funcionamento com a InfiRay T2S+ V2; não constituem certificação de funcionamento com todos os modelos. A abertura nativa de alguns drivers pode causar uma breve pausa. Nem todo modelo possui obturador ou oferece o mesmo comando de calibração.
 
-Windows 10/11, Visual Studio 2022 (C++ desktop, C++/CLI, ATL, .NET Framework 4.7.2 targeting pack).
+Se encontrar problemas, informe o modelo exato da câmera, a versão do Windows e os sintomas em [Issues](https://github.com/SUNFSG/OpenRMH-IRCAM-BR/issues).
 
-```powershell
-git clone https://github.com/<owner>/OpenRMH-IRCAM.git
-cd OpenRMH-IRCAM
-.\scripts\fetch-deps.ps1      # downloads OpenCV 4.9.0, GLFW 3.4, GLEW 2.3.1, C++/WinRT (~200 MB, not stored in git)
-.\scripts\build.ps1           # Release|x64  ->  src\x64\Release\IRCAM Thermal Viewer.exe
-```
+## Créditos e licenças
 
-Details, prerequisites and troubleshooting: [`docs/BUILDING.md`](docs/BUILDING.md).
+- **Rune Mark Hansen** — autor do IRCAM Thermal Viewer.
+- **Cyclotronic** e colaboradores — edição comunitária OpenRMH-IRCAM.
+- **SUNFSG** — mantenedor da edição brasileira, personalizações e capturas.
 
-## Repository layout
-
-```
-src/          Visual Studio solution and all source (C++/CLI WinForms + OpenGL)
-  res/          icons/images the build needs
-installer/    Inno Setup script for the Windows installer (see docs/BUILDING.md)
-scripts/      fetch-deps.ps1, build.ps1, build-manual.py
-docs/         building, supported cameras, architecture, developer guide
-  manual/       user manual source (Markdown + screenshots) and its PDF build settings
-examples/     MATLAB scripts that read the CSV exports
-deps/         (git-ignored) third-party libraries fetched by the script
-```
-
-## Licence
-
-[MIT](LICENSE) - copyright Rune Mark Hansen. Third-party libraries keep their own licences; see [`NOTICE.md`](NOTICE.md).
-
-## Contributing
-
-See [`CONTRIBUTING.md`](CONTRIBUTING.md). Issues and pull requests are welcome (contributions are accepted under the MIT licence);
-[`docs/DEVELOPER-GUIDE.md`](docs/DEVELOPER-GUIDE.md) explains how a frame flows through the program and how to add a camera model.
-See [`CHANGELOG.md`](CHANGELOG.md) for what changed in each release. Please do not commit binaries, downloaded
-dependencies, licence keys or personal paths (see `.gitignore`).
+Esta edição não é uma distribuição oficial do autor original. O upstream declara licença MIT e explica o histórico de autorização no [NOTICE original](https://github.com/Cyclotronic/OpenRMH-IRCAM/blob/main/NOTICE.md). Os avisos de autoria e os termos originais da base estão preservados em [LICENSE](LICENSE) e [NOTICE.md](NOTICE.md), e as licenças de dependências em [pt-br/licencas](pt-br/licencas). O NOTICE é o registro histórico do upstream, não uma lista dos arquivos presentes neste fork. As bibliotecas de terceiros têm licenças próprias; o componente OpenCV/FFmpeg separado utiliza LGPL. Consulte [redistribuição e dependências](pt-br/COMPILAR.md#avisos-para-a-publicação) antes de publicar pacotes binários.
