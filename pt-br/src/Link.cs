@@ -90,7 +90,7 @@ class Link {
        panel[panel.IndexOf(i)+1].OpCode==OpCodes.Stelem_Ref))-6;
    Require(panel[menuStart].GetLdcI4Value()==32 && panel[menuStart+1].OpCode==OpCodes.Newarr &&
        panel[menuStart+2].IsStloc(),"live menu array");
-   var menuKeep=new HashSet<int>{0,1,10,11,12,13,14,15,16,22,23,28,29};
+   var menuKeep=new HashSet<int>{0,1,10,11,12,13,14,15,22,23,28,29};
    for(int k=31;k>=0;k--){
        int at=menuStart+3+5*k;
        Require(panel[at].IsLdloc() && panel[at+1].GetLdcI4Value()==k &&
