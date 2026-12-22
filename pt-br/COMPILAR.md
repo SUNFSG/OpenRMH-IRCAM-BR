@@ -15,7 +15,7 @@ Use essa versão exata. O script valida o hash antes de modificar o binário; n�
 
 ## 2. Ferramentas de desenvolvimento
 
-Ambiente Linux com Bash, Mono (mcs e mono), Python 3 e utilitários coreutils. Para gerar o autoextrator, também é necessário NSIS. As ferramentas de compilação não são exigidas dos usuários finais.
+Ambiente Linux com Bash, Mono (mcs e mono), Python 3 e utilitários coreutils. Para gerar o instalador, também é necessário NSIS. As ferramentas de compilação não são exigidas dos usuários finais.
 
 - [dnlib 4.5.0](https://www.nuget.org/packages/dnlib/4.5.0) — extraia o pacote NuGet e use `lib/net45/dnlib.dll`.
 - [Microsoft.NETFramework.ReferenceAssemblies.net472 1.0.3](https://www.nuget.org/packages/Microsoft.NETFramework.ReferenceAssemblies.net472/1.0.3) — extraia o pacote NuGet e use a pasta `build/.NETFramework/v4.7.2` de assemblies de referência.
@@ -43,7 +43,18 @@ python3 ferramentas/empacotar.py "/caminho/pasta-com-as-DLLs"
 makensis -INPUTCHARSET UTF8 ferramentas/viewer-ptbr.nsi
 ```
 
-A saída ficará em `build/`. A pasta portátil terá 17 arquivos, com o executável, módulo PT-BR, bibliotecas, documentação e licenças que acompanharam a edição PT-BR. O empacotador copia apenas a lista validada e exige que os arquivos estejam presentes. O NSIS utiliza o ícone original, preservado como recurso de montagem do autoextrator em `ferramentas/MainIcon.ico`. Não é necessário manter a árvore de código C++ do fork para aplicar a transformação ou empacotar esta edição.
+A saída ficará em `build/`. A pasta portátil terá 17 arquivos, com o executável, módulo PT-BR, bibliotecas, documentação e licenças que acompanharam a edição PT-BR. O empacotador copia apenas a lista validada e exige que os arquivos estejam presentes. O NSIS utiliza o ícone original, preservado como recurso de montagem do instalador em `ferramentas/MainIcon.ico`. O instalador EXE usa a pasta Program Files de 64 bits, solicita elevação, permite selecionar atalhos e registra a desinstalação. Não inicia a aplicação com privilégios administrativos. O ZIP continua portátil. Não é necessário manter a árvore de código C++ do fork para aplicar a transformação ou empacotar esta edição.
+
+### Integridade dos arquivos da atualização do instalador
+
+Os seguintes hashes identificam o instalador testado e o ZIP portátil já publicado, que permanece inalterado. Os hashes da base upstream na seção 1 não mudam.
+
+| Arquivo | SHA-256 |
+|---|---|
+| `IRCAM-3.0.0-ptBR-Win64.exe` | `94abd4b28a4128f1861ea95f86c0deb3043f9bdbfce32ec0cc2a27a93a63ca30` |
+| `IRCAM-3.0.0-ptBR-Win64.zip` | `5fe296973a8ac3439a8767c7d7db53797f877336111647a8dcf1aa6dbe1c1b51` |
+
+Para verificar no Windows, use `Get-FileHash -Algorithm SHA256` no PowerShell. Confira também `SHA256SUMS.txt` na release. O código do instalador atualizado está em `ferramentas/viewer-ptbr.nsi`; se os arquivos da release forem substituídos mantendo a tag anterior, os arquivos “Source code” automáticos continuam correspondendo ao commit da tag, não ao instalador novo.
 
 ## Verificação
 
@@ -62,7 +73,7 @@ A edição brasileira deriva da versão comunitária OpenRMH-IRCAM v3.0.0-commun
 - A licença dnlib está preservada para as ferramentas de compilação. Os assemblies de referência do .NET e dnlib são baixados separadamente por quem compila, não fazem parte do pacote binário da edição brasileira.
 - O executável não é assinado digitalmente. Não apresente a versão como certificada, assinada ou oficial.
 
-O código e a documentação podem permanecer públicos separadamente dos downloads. A revisão técnica v3.0.0-ptbr.2 foi publicada, mas as verificações de redistribuição ainda não estão concluídas. Recomenda-se suspender a distribuição dos binários que incluam componentes com condições ainda não comprovadas até concluir as verificações.
+O código e a documentação podem permanecer públicos separadamente dos downloads. A revisão técnica v3.0.0-ptbr.2 foi publicada; o novo instalador foi testado pelo mantenedor, e as bibliotecas continuam as mesmas. Entretanto, as verificações de redistribuição ainda não estão concluídas. Recomenda-se suspender a distribuição dos binários que incluam componentes com condições ainda não comprovadas até concluir as verificações.
 
 ### Código-fonte correspondente ao FFmpeg
 

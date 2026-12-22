@@ -34,7 +34,7 @@ Capturas reais fornecidas pelo mantenedor da edição brasileira, usando uma Inf
 - Câmera térmica USB compatível com a base [OpenRMH-IRCAM v3.0.0-community.5](https://github.com/Cyclotronic/OpenRMH-IRCAM/releases/tag/v3.0.0-community.5).
 - Bibliotecas gráficas e runtime Visual C++ compatíveis.
 
-Na seção **Releases**, extraia todo o ZIP portátil em uma pasta nova ou execute o pacote EXE autoextrator. Abra `IRCAM Thermal Viewer.exe` e mantenha as DLLs ao lado dele. Conecte a câmera, selecione seu modelo em Configurações e clique em Conectar na primeira utilização, se necessário.
+Na seção **Releases**, escolha o instalador EXE ou extraia todo o ZIP portátil em uma pasta nova. O instalador usa a pasta de programas de 64 bits do Windows (normalmente `C:\Program Files\IRCAM Thermal Viewer`), permite escolher atalhos e registra a desinstalação em Configurações > Aplicativos. Para fixar o aplicativo no menu Iniciar, pesquise pelo nome e escolha **Fixar em Iniciar** com o botão direito. Na versão portátil, abra `IRCAM Thermal Viewer.exe` e mantenha as DLLs ao lado dele. Conecte a câmera, selecione seu modelo em Configurações e clique em Conectar na primeira utilização, se necessário.
 
 A transmissão deverá iniciar automaticamente quando a conexão for estabelecida. Para dispositivos que aparecem como “Camera” ou “USB Camera”, a primeira conexão manual permite associar a identificação USB do modelo. Consulte o [guia de uso da edição brasileira](pt-br/ferramentas/LEIA-ME.txt) para atalhos e detalhes.
 
@@ -46,7 +46,7 @@ O [guia de compilação](pt-br/COMPILAR.md) explica como gerar o executável mod
 
 ## Estado da versão
 
-A revisão publicada 3.0.0 PT-BR (tag `v3.0.0-ptbr.2`) passou por verificações estáticas, de empacotamento e de integridade dos downloads. O mantenedor confirmou o funcionamento da revisão na sua InfiRay T2S+ V2. Isso não representa certificação de funcionamento com todos os modelos de câmera. A abertura nativa de alguns drivers pode causar uma breve pausa. Nem todo modelo possui obturador ou oferece o mesmo comando de calibração.
+A revisão publicada 3.0.0 PT-BR (tag `v3.0.0-ptbr.2`) passou por verificações estáticas, de empacotamento e de integridade dos downloads. O mantenedor confirmou o funcionamento da revisão na sua InfiRay T2S+ V2 e a instalação do novo EXE no Windows. O ZIP portátil foi mantido sem alterações; o novo instalador contém os mesmos 17 arquivos do aplicativo. A desinstalação ainda precisa ser validada no Windows. Isso não representa certificação de funcionamento com todos os modelos de câmera. A abertura nativa de alguns drivers pode causar uma breve pausa. Nem todo modelo possui obturador ou oferece o mesmo comando de calibração.
 
 Se encontrar problemas, informe o modelo exato da câmera, a versão do Windows e os sintomas em [Issues](https://github.com/SUNFSG/OpenRMH-IRCAM-BR/issues).
 
