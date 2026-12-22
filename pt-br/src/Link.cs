@@ -82,6 +82,31 @@ class Link {
    var minimum=panel.Single(i=>i.IsLdcI4() && i.GetLdcI4Value()==835);
    Require(panel[panel.IndexOf(minimum)-1].GetLdcI4Value()==150,"scroll");
    minimum.Operand=501;
+   // Keep only the right-click controls used by the PT-BR live view.
+   // Keep the original fields/handlers allocated for native code references;
+   // remove the unused items (and redundant separators) from the menu itself.
+   var menuStart=panel.IndexOf(panel.Single(i=>i.OpCode==OpCodes.Ldfld &&
+       i.Operand is IField && ((IField)i.Operand).Name=="liveViewStreamToolStripMenuItem" &&
+       panel[panel.IndexOf(i)+1].OpCode==OpCodes.Stelem_Ref))-6;
+   Require(panel[menuStart].GetLdcI4Value()==32 && panel[menuStart+1].OpCode==OpCodes.Newarr &&
+       panel[menuStart+2].IsStloc(),"live menu array");
+   var menuKeep=new HashSet<int>{0,1,10,11,12,13,14,15,16,22,23,28,29};
+   for(int k=31;k>=0;k--){
+       int at=menuStart+3+5*k;
+       Require(panel[at].IsLdloc() && panel[at+1].GetLdcI4Value()==k &&
+           panel[at+2].OpCode==OpCodes.Ldarg_0 && panel[at+3].OpCode==OpCodes.Ldfld &&
+           panel[at+4].OpCode==OpCodes.Stelem_Ref,"live menu item "+k);
+       if(!menuKeep.Contains(k)){
+           for(int n=0;n<5;n++)panel.RemoveAt(at);
+       }else{
+           var ix=panel[at+1];
+           ix.OpCode=OpCodes.Ldc_I4;
+           ix.Operand=menuKeep.Count(n=>n<k);
+       }
+   }
+   panel[menuStart].OpCode=OpCodes.Ldc_I4;
+   panel[menuStart].Operand=menuKeep.Count;
+
    var session = new TypeDefUser("IRCAMThermalViewer","StreamSession",app.CorLibTypes.Object.TypeDefOrRef);
    session.Attributes=TypeAttributes.NotPublic|TypeAttributes.Abstract|TypeAttributes.Sealed|TypeAttributes.BeforeFieldInit;
    app.Types.Add(session);

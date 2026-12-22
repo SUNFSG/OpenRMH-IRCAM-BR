@@ -23,6 +23,7 @@ Capturas reais fornecidas pelo mantenedor da edição brasileira, usando uma Inf
 - Lembrança do último modelo selecionado e tentativa de conexão automática na abertura, quando o dispositivo é reconhecido.
 - Ajuste automático da faixa de cores e calibração de obturador nos modelos que suportam o comando.
 - Preferências de visualização preservadas entre sessões.
+- Menu do botão direito simplificado: rotação, nitidez e aparência dos marcadores.
 - Captura PNG sem arquivo RAW adicional; gravação de vídeo com configuração inicial de 25 FPS e vídeo RAW desativado.
 - Configurações compactas em duas colunas e registro de atividades fixo, oculto na exibição ao vivo.
 - Pacote simplificado com bibliotecas necessárias, sem exigir a instalação do Visual Studio para usar o aplicativo.
