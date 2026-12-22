@@ -57,12 +57,40 @@ A edição brasileira deriva da versão comunitária OpenRMH-IRCAM v3.0.0-commun
 
 - Confirme as condições de redistribuição do projeto original, inclusive o histórico de licença documentado no NOTICE upstream.
 - OpenCV 4.9.0, GLEW e GLFW têm avisos próprios, preservados conforme os pacotes de origem. A DLL de FFmpeg permanece separada.
-- **FFmpeg:** a licença da DLL de vídeo recebida com a base é LGPL segundo o NOTICE upstream. A documentação do FFmpeg orienta disponibilizar o código-fonte correspondente exatamente ao binário distribuído (incluindo eventuais alterações e configuração). Os arquivos de licença por si só não concluem esse requisito. Esta preparação não conseguiu identificar e verificar o código correspondente exato de `opencv_videoio_ffmpeg490_64.dll`; confirme com o fornecedor/upstream e disponibilize o material correspondente antes de publicar o EXE/ZIP.
-- **Runtime Visual C++:** confirme a autorização e os termos de redistribuição aplicáveis às DLLs incluídas no pacote. O runtime oficial é obtido pela Microsoft; ser um programa gratuito não elimina os termos de redistribuição.
-- A licença dnlib está preservada para as ferramentas de compilação. Os assemblies de referência do .NET e dnlib são baixados separadamente por quem compila, não fazem parte do pacote binário edição brasileira.
+- **FFmpeg:** a licença da DLL de vídeo recebida com a base é LGPL segundo o NOTICE upstream. A procedência exata foi identificada (veja abaixo). Disponibilize os fontes correspondentes e os scripts de compilação com a release. A identificação e os textos de licença, isoladamente, não encerram as obrigações de redistribuição.
+- **Runtime Visual C++:** os arquivos `concrt140.dll`, `msvcp140.dll`, `vcruntime140.dll` e `vcruntime140_1.dll` da release têm versão 14.44.35211.0. A autorização de redistribuição ainda deve ser confirmada pelas condições da licença do Visual Studio aplicável. Uma alternativa é não empacotar essas DLLs e orientar a instalação do [Microsoft Visual C++ Redistributable x64 oficial](https://learn.microsoft.com/pt-br/cpp/windows/latest-supported-vc-redist), sem instalar o Visual Studio. `stdole.dll` é outro componente Microsoft (assembly 17.0.0.0); sua licença deve ser verificada separadamente ou sua necessidade reavaliada e testada antes de excluí-lo.
+- A licença dnlib está preservada para as ferramentas de compilação. Os assemblies de referência do .NET e dnlib são baixados separadamente por quem compila, não fazem parte do pacote binário da edição brasileira.
 - O executável não é assinado digitalmente. Não apresente a versão como certificada, assinada ou oficial.
 
-O código e documentos deste pacote podem ser preparados no fork separadamente dos downloads. Mantenha a release binária como rascunho até resolver as verificações de redistribuição e testes relevantes.
+O código e a documentação podem permanecer públicos separadamente dos downloads. A revisão técnica v3.0.0-ptbr.2 foi publicada, mas as verificações de redistribuição ainda não estão concluídas. Recomenda-se suspender a distribuição dos binários que incluam componentes com condições ainda não comprovadas até concluir as verificações.
+
+### Código-fonte correspondente ao FFmpeg
+
+O arquivo `opencv_videoio_ffmpeg490_64.dll` distribuído na base community.5 e na revisão PT-BR tem:
+
+- MD5: `cb4db51ee9a423e6168b9d08bee61efc` (igual ao valor BIN64 no [ffmpeg.cmake do OpenCV 4.9.0](https://github.com/opencv/opencv/blob/4.9.0/3rdparty/ffmpeg/ffmpeg.cmake)).
+- SHA-256: `969a3219854b6b654a7e5a89ccdb87f3cc143af5e43858eea0ad9275237ea406`.
+- Versão FFmpeg identificada nas strings do binário: 4.4.4.
+- Commit dos binários OpenCV: [fbac408a47977ee4265f39e7659d33f1dfef5216](https://github.com/opencv/opencv_3rdparty/commit/fbac408a47977ee4265f39e7659d33f1dfef5216).
+- Commit do material-fonte associado oficialmente pelo OpenCV: [c25d75348eb02bda9e802ed02865b8aa27efa40f](https://github.com/opencv/opencv_3rdparty/tree/c25d75348eb02bda9e802ed02865b8aa27efa40f), branch `ffmpeg/4.x_20231225_src`.
+- A pasta `sources` contém `opencv_ffmpeg.tar.xz`, `build` e `opencv`. A árvore possui também `build_update.sh`, os avisos de licença e um submódulo OpenCV fixado em `62f1a7410d5e5e03d6cee5c95549bf61d5ee98db`.
+
+Para disponibilizar uma cópia do material-fonte na própria release sem poluir o código PT-BR, use Git no PowerShell em uma pasta de trabalho separada (não dentro do fork):
+
+```powershell
+git clone --depth 1 --single-branch --branch ffmpeg/4.x_20231225_src https://github.com/opencv/opencv_3rdparty.git opencv-ffmpeg-fontes
+cd opencv-ffmpeg-fontes
+git rev-parse HEAD
+```
+
+O commit exibido deve ser exatamente `c25d75348eb02bda9e802ed02865b8aa27efa40f`. Confira o conteúdo de `sources`, os scripts, as licenças e as dependências-fonte necessárias. Preserve-os sem remover avisos. Gere o arquivo:
+
+```powershell
+git archive --format=zip --output="../OpenCV-FFmpeg-4.9.0-Fontes.zip" HEAD sources build_update.sh license.txt readme.txt .gitmodules
+cd ..
+```
+
+O arquivo evita incluir novamente as DLLs do diretório `ffmpeg`. O Git archive não inclui conteúdo de submódulos; por isso, preserve também a referência do OpenCV no commit fixado e forneça o código desse commit quando necessário para reconstruir o módulo. O material ainda deve ser conferido quanto à completude, inclusive o código das dependências utilizadas pelo build, antes de considerá-lo correspondente e completo. Anexe-o à release com os demais downloads e mantenha um link ao arquivo na descrição e no README. Veja o [checklist oficial do FFmpeg](https://ffmpeg.org/legal.html).
 
 Referências:
 
